@@ -1,7 +1,5 @@
 # 🎣 SecureTraining - A Phishing Simulation & Training Platform
 
-[![Project Status: Showcase](https://img.shields.io/badge/status-showcase-blue.svg)](./)
-
 ---
 
 > **Please Note:** This repository is a showcase for **SecureTraining**, a project developed by a team of three. The source code is private, but this README provides a comprehensive overview of the application's features, architecture, and the technologies we used to build it.
@@ -68,6 +66,7 @@ We built this project using a modern and robust Python/Django stack, focusing on
 
 This project was a collaborative effort. We are proud of what we built together and would be happy to discuss our work.
 
+- **Vishwas Adhikari** - [LinkedIn](https://www.linkedin.com/in/vishwasadhikari/)
 - **Sohan Kanna** - [LinkedIn](https://www.linkedin.com/in/sohan-kanna/)
 - **Sujan** - [LinkedIn](https://www.linkedin.com/in/sujan-h-u-80550a296/)
-- **Vishwas Adhikari** - [LinkedIn](https://www.linkedin.com/in/vishwasadhikari/)
+
