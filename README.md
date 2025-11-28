@@ -1,4 +1,4 @@
-# 🎣 SecureTraining - A Phishing Simulation & Training Platform
+# Phishing Simulation & Training Platform
 
 ---
 
